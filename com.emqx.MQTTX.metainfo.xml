@@ -38,9 +38,13 @@
   </content_rating>
 
   <releases>
+    <release version="1.14.1" date="2026-12-23">
+      <url type="details">https://github.com/emqx/MQTTX/releases/tag/v1.14.1</url>
+      <description></description>
+    </release>
     <release version="1.13.3" date="2026-11-04">
       <url type="details">https://github.com/emqx/MQTTX/releases/tag/v1.13.3</url>
-      <description></description>
+      <description/>
     </release>
     <release version="1.13.0" date="2026-01-23">
       <description/>
