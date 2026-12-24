@@ -27,8 +27,8 @@ modules:
       - install -D com.emqx.MQTTX.metainfo.xml /app/share/metainfo/com.emqx.MQTTX.metainfo.xml
     sources:
       - type: file
-        url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3.AppImage
-        sha256: 72562eae4423e845b30a284b147652146f1bb3b0607ecfddbb9cce2d3fabf209
+        url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1.AppImage
+        sha256: 86f95c6d5b1c8c73509fc4237ff03b0ca1f93faf4e68204707c8f1688f05f1f7
         dest-filename: MQTTX.AppImage
         x-checker-data:
           type: json
